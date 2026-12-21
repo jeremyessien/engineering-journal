@@ -1,0 +1,14 @@
+.DS_Store
+.vscode/
+.idea/
+
+*.o
+*.a
+*.out
+*.dSYM/
+build/
+bin/
+
+.env
+__pycache__/
+node_modules/
